@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Parquímetro online</title>
+</head>
+<body>
+
+    <main>
+        <h1>Parquímetro online</h1>
+        <h2>Insira o valor em R$ para calcular o tempo de permanência</h2>
+
+        <div id="tabela">
+            <h3>Tabela de preços</h3>
+            <ul>
+                <li>R$ 1,00 - 30 minutos</li>
+                <li>R$ 1,75 - 60 minutos</li>
+                <li>R$ 3,00 - 120 minutos</li>
+            </ul>
+        </div>
+
+        <div id="input">
+            <input type="number" placeholder="Insira o valor desejado" id="input_valor" step="0.01" min="0">
+        </div>
+        
+        <button id="btn_calcular">Calcular tempo</button>
+
+        <div id="resultado"></div>
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
